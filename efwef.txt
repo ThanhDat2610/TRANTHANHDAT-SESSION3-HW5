@@ -1,0 +1,50 @@
+VI DU PYTHON - KE THUA (INHERITANCE) TRONG OOP
+
+PROMPT: “Viet vi du Python minh hoa nguyen ly ke thua (Inheritance)
+trong OOP voi lop Animal va Dog. Giai thich tung dong code.”
+
+DOAN CODE PYTHON:
+
+class Animal: def init(self, name): self.name = name
+
+    def speak(self):
+        print("Animal makes a sound")
+
+class Dog(Animal): def init(self, name, breed): super().__init__(name)
+self.breed = breed
+
+    def speak(self):
+        print("Dog barks")
+
+my_dog = Dog(“Buddy”, “Golden Retriever”) my_dog.speak()
+
+GIAI THICH TUNG DONG:
+
+class Animal: - Tao lop Animal (lop cha).
+
+def init(self, name): - Ham khoi tao, duoc goi khi tao doi tuong moi.
+
+self.name = name - Luu ten cua dong vat vao thuoc tinh name.
+
+def speak(self): - Phuong thuc speak cua lop Animal.
+
+print(“Animal makes a sound”): - In ra am thanh chung cua dong vat.
+
+class Dog(Animal): - Lop Dog ke thua lop Animal.
+
+def init(self, name, breed): - Ham khoi tao cua lop Dog.
+
+super().__init__(name): - Goi ham khoi tao cua lop cha Animal.
+
+self.breed = breed: - Luu giong cho.
+
+def speak(self): - Ghi de (override) phuong thuc speak cua lop cha.
+
+print(“Dog barks”): - In ra am thanh rieng cua cho.
+
+my_dog = Dog(“Buddy”, “Golden Retriever”): - Tao doi tuong Dog.
+
+my_dog.speak(): - Goi phuong thuc speak, se chay phien ban cua lop Dog.
+
+NHAN XET: AI da giai thich dung tung buoc, tu khai bao lop, ke thua,
+super() cho den override phuong thuc.

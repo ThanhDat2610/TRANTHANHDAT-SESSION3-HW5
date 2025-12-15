@@ -1,0 +1,25 @@
+SO SANH BUBBLE SORT - MERGE SORT - QUICK SORT
+
+PROMPT BAN DAU: “So sanh Bubble Sort, Merge Sort va Quick Sort theo tieu
+chi: do phuc tap thoi gian, do phuc tap bo nho, va tinh huong ap dung.”
+
+CAU TRA LOI DANG VAN BAN: Bubble Sort la thuat toan don gian, O(n^2),
+phu hop du lieu nho. Merge Sort co do phuc tap O(n log n), ton bo nho,
+phu hop du lieu lon. Quick Sort trung binh O(n log n), nhanh trong thuc
+te nhung co truong hop xau nhat O(n^2).
+
+YEU CAU LAI PROMPT: “Trinh bay ket qua duoi dang bang.”
+
+KET QUA DANG BANG:
+
+Thuat toan: Bubble Sort - Thoi gian: O(n^2), tot nhat O(n) - Bo nho:
+O(1) - Ap dung: Hoc tap, du lieu nho
+
+Thuat toan: Merge Sort - Thoi gian: O(n log n) - Bo nho: O(n) - Ap dung:
+Du lieu lon, can tinh on dinh
+
+Thuat toan: Quick Sort - Thoi gian: Trung binh O(n log n), xau nhat
+O(n^2) - Bo nho: O(log n) - Ap dung: Du lieu lon, can toc do cao
+
+KET LUAN: Yeu cau ro dinh dang (bang) giup cau tra loi de hieu va de so
+sanh hon.

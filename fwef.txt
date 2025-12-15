@@ -1,0 +1,27 @@
+BẢNG SO SÁNH CÁCH GIẢI THÍCH BREADTH FIRST SEARCH (BFS)
+
+(1) Học sinh lớp 10
+- Giải thích: BFS là cách duyệt các điểm trong một sơ đồ bằng cách đi từng lớp một, từ gần đến xa.
+- Độ chi tiết: Thấp
+- Ngôn ngữ: Đơn giản, đời thường
+- Ví dụ: Tìm bạn trong trường, hỏi từ lớp mình rồi lan ra các lớp khác.
+
+(2) Sinh viên năm 1 CNTT
+- Giải thích: BFS là thuật toán duyệt đồ thị theo chiều rộng, sử dụng hàng đợi (queue).
+- Độ chi tiết: Trung bình
+- Ngôn ngữ: Thuật ngữ cơ bản (đỉnh, cạnh, đồ thị)
+- Ví dụ: Duyệt tất cả các đỉnh kề trước khi đi sâu hơn.
+
+(3) Lập trình viên 5 năm kinh nghiệm
+- Giải thích: BFS duyệt đồ thị theo level-order, dùng queue, độ phức tạp O(V+E).
+- Độ chi tiết: Cao
+- Ngôn ngữ: Kỹ thuật, chuyên sâu
+- Ví dụ: Tìm đường đi ngắn nhất trong đồ thị không trọng số.
+
+SO SÁNH & ĐÁNH GIÁ
+- Mức độ chi tiết và thuật ngữ tăng dần theo trình độ người học.
+- Ví dụ chuyển từ đời sống sang bài toán thực tế.
+
+CÁCH PHÙ HỢP NHẤT
+- Phù hợp nhất: Sinh viên năm 1 CNTT
+- Lý do: Cân bằng giữa dễ hiểu và đúng bản chất thuật toán.

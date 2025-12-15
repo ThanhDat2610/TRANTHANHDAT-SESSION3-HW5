@@ -1,0 +1,47 @@
+GIẢI THÍCH CÁCH HOẠT ĐỘNG CỦA QUEUE (HÀNG ĐỢI)
+
+1. KHÁI NIỆM QUEUE
+Queue (hàng đợi) là cấu trúc dữ liệu hoạt động theo nguyên tắc FIFO
+(First In - First Out), tức là vào trước thì ra trước.
+
+Hai thao tác cơ bản:
+- Enqueue: thêm phần tử vào cuối hàng đợi
+- Dequeue: lấy phần tử ra khỏi đầu hàng đợi
+
+2. MÔ TẢ TRỰC QUAN
+Có thể tưởng tượng Queue giống như hàng người xếp hàng mua vé.
+Người đến trước sẽ được phục vụ trước.
+
+3. SƠ ĐỒ MINH HỌA BẰNG ASCII ART
+
+Ban đầu queue rỗng:
+FRONT -> [    ] <- REAR
+
+Sau khi enqueue 10:
+FRONT -> [ 10 ] <- REAR
+
+Enqueue thêm 20:
+FRONT -> [ 10 ] -> [ 20 ] <- REAR
+
+Enqueue thêm 30:
+FRONT -> [ 10 ] -> [ 20 ] -> [ 30 ] <- REAR
+
+Dequeue (lấy 10 ra):
+FRONT -> [ 20 ] -> [ 30 ] <- REAR
+
+4. GIẢI THÍCH THEO SƠ ĐỒ
+- FRONT luôn trỏ tới phần tử đầu tiên được lấy ra
+- REAR luôn trỏ tới phần tử được thêm vào sau cùng
+- Không thể lấy phần tử ở giữa queue
+
+5. CHỈNH PROMPT KHI AI CHỈ TRẢ LỜI CHỮ
+
+Prompt ban đầu:
+"Giải thích cách hoạt động của Queue."
+
+Prompt chỉnh sửa:
+"Giải thích cách hoạt động của Queue và hãy thêm sơ đồ minh họa bằng ASCII art hoặc mô tả trực quan."
+
+Mục đích chỉnh Prompt:
+- Buộc AI phải trình bày bằng hình ảnh/sơ đồ
+- Giúp người học dễ hình dung hơn

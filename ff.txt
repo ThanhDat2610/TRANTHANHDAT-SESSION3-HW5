@@ -1,0 +1,69 @@
+SO SÁNH ARRAY VÀ LINKED LIST & CHỈNH PROMPT
+
+1. SO SÁNH ARRAY VÀ LINKED LIST
+
+Tiêu chí: Tốc độ truy cập
+- Array: Truy cập nhanh O(1) thông qua chỉ số.
+- Linked List: Truy cập chậm O(n), phải duyệt từ đầu.
+
+Tiêu chí: Bộ nhớ
+- Array: Dùng bộ nhớ liên tục, có thể lãng phí nếu cấp dư.
+- Linked List: Dùng bộ nhớ động, tốn thêm bộ nhớ cho con trỏ.
+
+Tiêu chí: Tình huống áp dụng
+- Array: Phù hợp khi cần truy cập ngẫu nhiên nhanh, ít chèn/xóa.
+- Linked List: Phù hợp khi thường xuyên chèn/xóa, không cần truy cập ngẫu nhiên.
+
+2. CODE MINH HỌA CHÈN PHẦN TỬ
+
+2.1. Chèn phần tử vào Array (C)
+
+#include <stdio.h>
+
+int main() {
+    int a[10] = {1, 2, 3, 4, 5};
+    int n = 5;
+    int pos = 2;
+    int x = 99;
+
+    for(int i = n; i > pos; i--) {
+        a[i] = a[i - 1];
+    }
+    a[pos] = x;
+    n++;
+
+    for(int i = 0; i < n; i++) {
+        printf("%d ", a[i]);
+    }
+    return 0;
+}
+
+2.2. Chèn phần tử vào Linked List (C)
+
+#include <stdio.h>
+#include <stdlib.h>
+
+struct Node {
+    int data;
+    struct Node* next;
+};
+
+void insertAtHead(struct Node** head, int x) {
+    struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
+    newNode->data = x;
+    newNode->next = *head;
+    *head = newNode;
+}
+
+3. CHỈNH PROMPT KHI AI CHỈ TRẢ LỜI LÝ THUYẾT
+
+Prompt ban đầu:
+“So sánh Array và Linked List theo tốc độ truy cập, bộ nhớ, tình huống áp dụng.”
+
+Prompt chỉnh sửa:
+“So sánh Array và Linked List theo tốc độ truy cập, bộ nhớ, tình huống áp dụng.
+Sau đó, viết code C minh họa thao tác chèn phần tử vào Array và Linked List.”
+
+Mục đích chỉnh Prompt:
+- Ép AI phải đưa ví dụ code.
+- Tránh câu trả lời chỉ mang tính lý thuyết.

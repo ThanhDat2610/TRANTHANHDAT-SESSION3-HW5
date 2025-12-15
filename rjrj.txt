@@ -1,0 +1,88 @@
+KHÁI NIỆM NÂNG CAO ĐƯỢC CHỌN: GRAPH (ĐỒ THỊ)
+
+========================
+PROMPT 1
+========================
+Prompt:
+"Giải thích khái niệm Graph cho người mới bắt đầu, chưa học cấu trúc dữ liệu."
+
+Kết quả AI:
+Graph (đồ thị) là một cách biểu diễn mối quan hệ giữa các đối tượng.
+- Mỗi đối tượng được gọi là một đỉnh (vertex).
+- Mối liên hệ giữa hai đối tượng được gọi là cạnh (edge).
+
+Ví dụ:
+- Các thành phố là đỉnh, các con đường nối giữa chúng là cạnh.
+- Người dùng mạng xã hội là đỉnh, mối quan hệ bạn bè là cạnh.
+
+Graph được dùng khi dữ liệu không theo dạng tuyến tính như mảng hay danh sách, mà có nhiều mối liên hệ phức tạp.
+
+========================
+PROMPT 2
+========================
+Prompt:
+"So sánh Graph với Tree bằng bảng so sánh."
+
+Kết quả AI:
+
+| Tiêu chí            | Graph                         | Tree                         |
+|---------------------|-------------------------------|------------------------------|
+| Cấu trúc            | Tổng quát, linh hoạt           | Có cấu trúc phân cấp         |
+| Chu trình           | Có thể có chu trình           | Không có chu trình           |
+| Số nút gốc          | Không bắt buộc                | Có đúng 1 nút gốc            |
+| Mối quan hệ         | Nhiều – nhiều                 | Cha – con                    |
+| Ứng dụng            | Bản đồ, mạng xã hội           | Cây thư mục, cây tìm kiếm    |
+
+========================
+PROMPT 3
+========================
+Prompt:
+"Viết ví dụ minh họa Graph bằng code Python đơn giản."
+
+Kết quả AI:
+```python
+graph = {
+    'A': ['B', 'C'],
+    'B': ['A', 'D'],
+    'C': ['A'],
+    'D': ['B']
+}
+
+def print_graph(g):
+    for node in g:
+        print(node, '->', g[node])
+
+print_graph(graph)
+```
+
+Ví dụ trên biểu diễn một đồ thị vô hướng bằng danh sách kề.
+Mỗi đỉnh lưu danh sách các đỉnh kề với nó.
+
+========================
+PROMPT 4
+========================
+Prompt:
+"Giải thích lại Graph cho 2 đối tượng: người mới học và sinh viên năm 3 CNTT."
+
+Kết quả AI:
+
+- Với người mới:
+Graph giống như một bản đồ các mối quan hệ.
+Mọi thứ được nối với nhau bằng các đường liên kết.
+Chỉ cần hiểu: đỉnh là điểm, cạnh là đường nối.
+
+- Với sinh viên năm 3:
+Graph là cấu trúc dữ liệu G = (V, E), trong đó:
+- V là tập các đỉnh
+- E là tập các cạnh (có hướng hoặc vô hướng, có trọng số hoặc không)
+Graph được dùng trong nhiều thuật toán quan trọng như BFS, DFS, Dijkstra, Kruskal, Prim và có độ phức tạp phụ thuộc vào cách biểu diễn (ma trận kề, danh sách kề).
+
+========================
+NHẬN XÉT CHUNG
+========================
+Qua 4 Prompt liên tiếp, có thể thấy:
+- AI mở rộng dần mức độ kiến thức.
+- Ngôn ngữ chuyển từ đơn giản → học thuật.
+- Nội dung đi từ khái niệm → so sánh → minh họa → phân hóa đối tượng.
+
+Điều này thể hiện khả năng thích nghi và điều chỉnh cách trả lời của AI theo mục tiêu và trình độ người học.

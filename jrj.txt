@@ -1,0 +1,42 @@
+PHÂN TÍCH SỰ KHÁC BIỆT GIỮA HAI CÁCH GIẢI THÍCH QUICK SORT
+
+1. Bối cảnh Prompt 1
+Đối tượng: Học sinh cấp 3, chưa biết gì về thuật toán sắp xếp.
+
+Cách AI giải thích:
+- Ngôn ngữ đơn giản, gần gũi, tránh thuật ngữ chuyên sâu.
+- Dùng ví dụ đời sống (chia nhóm, chọn điểm mốc, so sánh số lớn – nhỏ).
+- Không đề cập nhiều đến độ phức tạp hay tối ưu.
+- Mục tiêu chính là giúp người học hình dung được ý tưởng cốt lõi của Quick Sort.
+
+Trọng tâm:
+- Quick Sort là gì?
+- Hoạt động ra sao một cách trực quan?
+- Không yêu cầu kiến thức lập trình hay thuật toán trước đó.
+
+2. Bối cảnh Prompt 2
+Đối tượng: Lập trình viên junior, đã biết Bubble Sort.
+
+Cách AI giải thích:
+- Sử dụng thuật ngữ kỹ thuật như: pivot, partition, đệ quy.
+- So sánh Quick Sort với Bubble Sort để người học liên hệ kiến thức cũ.
+- Giải thích rõ hơn về hiệu năng và lý do Quick Sort nhanh hơn.
+- Cung cấp ví dụ code Python minh họa cụ thể.
+
+Trọng tâm:
+- Cách Quick Sort hoạt động chi tiết.
+- Sự khác biệt và ưu điểm so với Bubble Sort.
+- Ứng dụng thực tế thông qua mã nguồn.
+
+3. So sánh sự khác biệt chính
+- Mức độ chi tiết: Prompt 2 chi tiết và kỹ thuật hơn Prompt 1.
+- Ngôn ngữ: Prompt 1 dùng ngôn ngữ phổ thông, Prompt 2 dùng ngôn ngữ lập trình.
+- Ví dụ: Prompt 1 dùng ví dụ đời sống, Prompt 2 dùng ví dụ code.
+- Mục tiêu: Prompt 1 nhằm giúp hiểu khái niệm, Prompt 2 nhằm giúp áp dụng.
+
+4. Kết luận
+AI điều chỉnh cách giải thích dựa trên bối cảnh người học:
+- Với người mới hoàn toàn: AI ưu tiên sự đơn giản, trực quan.
+- Với người đã có nền tảng: AI đi sâu vào kỹ thuật, so sánh và triển khai code.
+
+Điều này cho thấy AI có khả năng thích nghi nội dung, mức độ chi tiết và cách diễn đạt để phù hợp với trình độ và nhu cầu của từng đối tượng người dùng.

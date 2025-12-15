@@ -1,0 +1,23 @@
+NOI DUNG SO SANH PROMPT STACK
+
+Prompt 1: Giai thich cau truc du lieu Stack.
+
+Prompt 2: Toi chua biet gi ve cau truc du lieu Stack. Hay giai thich don
+gian kem vi du doi thuc (chong dia).
+
+SO SANH
+
+-   Doi tuong: Prompt 1: Nguoi da co kien thuc lap trinh Prompt 2: Nguoi
+    moi hoan toan
+
+-   Ngon ngu: Prompt 1: Thuat ngu ky thuat (LIFO, Push, Pop) Prompt 2:
+    Ngon ngu doi thuong, de hieu
+
+-   Cach giai thich: Prompt 1: Dinh nghia truc tiep Prompt 2: Lien he
+    doi thuc
+
+-   Vi du: Prompt 1: Khong ro rang Prompt 2: Chong dia, Undo, Back
+
+-   Hieu qua: Prompt 1: Hieu ly thuyet Prompt 2: Hieu ban chat, de nho
+
+KET LUAN: Prompt 2 hieu qua hon cho nguoi moi hoc.

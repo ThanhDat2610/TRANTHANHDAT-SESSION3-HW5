@@ -1,0 +1,104 @@
+CHỦ ĐỀ: QUANG HỢP & KỸ THUẬT “TRUY VẾT TỪNG BƯỚC” (STEP-BY-STEP)
+
+========================
+PROMPT 1
+========================
+Prompt:
+"Hãy giải thích quá trình quang hợp của cây xanh theo từng bước chi tiết, giống như một chuỗi gọi hàm (step-by-step). Minh họa bằng sơ đồ ASCII thể hiện ánh sáng → diệp lục → phản ứng tạo năng lượng → tạo đường (glucose)."
+
+Kết quả AI:
+Quang hợp có thể hiểu như một chuỗi các bước xử lý liên tiếp:
+
+Bước 1: Nhận năng lượng ánh sáng
+- Ánh sáng mặt trời chiếu vào lá cây.
+- Diệp lục trong lục lạp hấp thụ năng lượng ánh sáng.
+
+Bước 2: Chuyển đổi năng lượng
+- Năng lượng ánh sáng được chuyển thành năng lượng hóa học (ATP, NADPH).
+- Quá trình này diễn ra ở pha sáng.
+
+Bước 3: Tạo đường glucose
+- CO₂ từ không khí và năng lượng hóa học được dùng để tổng hợp glucose.
+- Quá trình này diễn ra ở pha tối (chu trình Calvin).
+
+Bước 4: Lưu trữ và sử dụng
+- Glucose được dùng làm năng lượng cho cây hoặc lưu trữ dưới dạng tinh bột.
+
+========================
+PROMPT 2 (YÊU CẦU LẠI DO CHỈ TRẢ LỜI CHỮ)
+========================
+Prompt:
+"Vẽ sơ đồ minh họa quá trình quang hợp bằng dạng cây hoặc mũi tên ASCII."
+
+Kết quả AI:
+
+Ánh sáng mặt trời
+        |
+        v
+   Diệp lục (lá)
+        |
+        v
+ Pha sáng (tạo ATP, NADPH)
+        |
+        v
+ CO₂ + H₂O
+        |
+        v
+ Chu trình Calvin
+        |
+        v
+ Glucose (C₆H₁₂O₆)
+        |
+        v
+ Năng lượng & sinh trưởng của cây
+
+========================
+PROMPT 3 (MỞ RỘNG KỸ THUẬT)
+========================
+Prompt:
+"Giải thích kỹ thuật ‘truy vết từng bước’ (step-by-step tracing) và vì sao kỹ thuật này không chỉ dùng trong lập trình mà còn hữu ích khi học các quy trình như quang hợp."
+
+Kết quả AI:
+Kỹ thuật truy vết từng bước là cách chia một quá trình phức tạp thành các bước nhỏ, rõ ràng và có thứ tự.
+
+Trong lập trình:
+- Giúp hiểu luồng chạy của chương trình.
+- Dễ tìm lỗi (debug).
+- Hiểu rõ đầu vào → xử lý → đầu ra.
+
+Trong học tập quy trình (như quang hợp):
+- Giúp học sinh không bị “ngợp” kiến thức.
+- Hiểu quan hệ nguyên nhân – kết quả.
+- Dễ ghi nhớ vì mỗi bước có vai trò cụ thể.
+
+========================
+PROMPT 4 (TỰ ĐẶT – LIÊN HỆ THỰC TẾ)
+========================
+Prompt:
+"Lấy ví dụ một quy trình khác ngoài lập trình và sinh học để minh họa hiệu quả của kỹ thuật truy vết từng bước."
+
+Kết quả AI:
+Ví dụ: Quy trình nấu cơm bằng nồi cơm điện
+
+Gạo
+ ↓ (vo gạo)
+Gạo sạch
+ ↓ (thêm nước)
+Nồi cơm
+ ↓ (cắm điện)
+Gia nhiệt
+ ↓ (nước cạn)
+Cơm chín
+
+Việc chia nhỏ từng bước giúp người học:
+- Không bỏ sót thao tác
+- Dễ sửa sai nếu cơm bị nhão hoặc khô
+- Áp dụng lại cho các quy trình khác trong cuộc sống
+
+========================
+KẾT LUẬN
+========================
+Kỹ thuật “truy vết từng bước”:
+- Không chỉ dành cho lập trình.
+- Rất hiệu quả khi học các quy trình khoa học, sinh học, kỹ thuật và đời sống.
+- Giúp AI (và con người) giải thích kiến thức một cách logic, dễ hiểu và có hệ thống.
